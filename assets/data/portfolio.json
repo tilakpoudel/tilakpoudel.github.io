@@ -3,8 +3,8 @@
     "name": "Tilak Poudel",
     "roles": [
       "Software Engineer",
-      "Data Science Explorer",
-      "Educator & Thinker"
+      "M.Sc. Data Science Candidate",
+      "Lecturer & Technology Educator"
     ],
     "tagline": "Building scalable systems, exploring intelligent data, and sharing timeless wisdom.",
     "location": "Kathmandu, Nepal",
@@ -159,7 +159,9 @@
         "REST APIs",
         "GraphQL",
         "mTLS",
-        "Prisma"
+        "Prisma",
+        "System Design",
+        "ADRs"
       ]
     },
     {
@@ -205,6 +207,22 @@
     }
   ],
   "experience": [
+    {
+      "title": "Part-Time Lecturer",
+      "company": "Sahid Smarak College and Academia International College",
+      "period": "2026 – Present",
+      "color": "amber",
+      "achievements": [
+        "Teach UI/UX design, mobile programming, and machine learning through practical projects"
+      ],
+      "chips": [
+        "Teaching",
+        "UI/UX",
+        "Mobile Programming",
+        "Machine Learning"
+      ],
+      "certificates-link": []
+    },
     {
       "title": "Workshop Facilitator: ML-Powered Web Application Development",
       "company": "Sahid Smarak College Kritipur, Kathmandu, Nepal",
@@ -254,22 +272,29 @@
     },
     {
       "title": "Software Engineer",
-      "company": "DzangoLab",
-      "period": "2021 – Present",
+      "company": "DzangoLab / Eight Bit Pvt. Ltd.",
+      "period": "Apr 2021 – Feb 2026",
       "color": "indigo",
       "achievements": [
-        "Improved database query performance by <strong>30%</strong> through advanced indexing and optimization",
-        "Implemented secure <strong>mTLS authentication</strong> across microservices architecture",
-        "Built Docker-based CI/CD pipeline reducing deployment downtime by <strong>40%</strong>",
-        "Led feature flag architecture enabling safe, iterative feature releases",
-        "Delivered data analytics solutions for carbon footprint tracking (Wenow), building dashboards and ex-tracting insights to drive sustainability-focused business decisions."
+        "Contributed to application architecture and system design, translating stakeholder requirements into technical approaches and maintainable solutions; documented key choices and trade-offs in <strong>Architecture Decision Records (ADRs)</strong>",
+        "Coordinated with teams in the <strong>US, France, and Thailand</strong>, and collaborated with engineers supporting European organizations including <strong>ENGIE</strong> (energy) and <strong>CITEO</strong> (packaging and recycling)",
+        "Documented technical requirements and managed development tasks and defects in <strong>Jira and Trello</strong>; wrote automated tests for feature behavior and edge cases",
+        "Improved database query performance by <strong>30%</strong> through indexing and SQL query optimization",
+        "Implemented <strong>mTLS authentication</strong> across microservices and contributed to feature-flag design for controlled, iterative releases",
+        "Built and maintained Docker-based <strong>CI/CD</strong> pipelines, improving deployment reliability and reducing downtime by <strong>40%</strong>",
+        "Delivered dashboards and data analytics for <strong>Wenow's carbon-footprint tracking solutions</strong>, helping translate sustainability data into useful insights"
       ],
       "chips": [
         "Laravel",
         "React",
         "Docker",
         "PostgreSQL",
-        "mTLS"
+        "mTLS",
+        "System Design",
+        "ADRs",
+        "Automated Testing",
+        "Jira",
+        "Trello"
       ],
       "certificates-link": [
         {
@@ -327,7 +352,7 @@
     {
       "year": "2015",
       "title": "Started CSIT",
-      "sub": "BSc Computer Science",
+      "sub": "BSc CSIT · 82.2%",
       "icon": "book",
       "color": "indigo",
       "active": false
@@ -343,7 +368,7 @@
     {
       "year": "2021",
       "title": "DzangoLab",
-      "sub": "Senior Engineer",
+      "sub": "Software Engineer · Eight Bit Pvt. Ltd.",
       "icon": "flask",
       "color": "indigo",
       "active": false
@@ -380,8 +405,8 @@
       "category": "Web App · Forestry",
       "color": "emerald",
       "problem": "Community forests in Nepal needed a practical way to digitize day-to-day operations and organize operational records.",
-      "approach": "Discussed needs with stakeholders, shaped the application design, and planned and developed a system for stock, loan and debt, events, billing, and other forest-related activities.",
-      "impact": "Digitized community forest operations",
+      "approach": "Discussed needs with stakeholders, shaped the application design, and developed and successfully deployed a system for stock, loans and debts, events, billing, and other forest-related activities.",
+      "impact": "Successfully deployed community forest management system",
       "impactColor": "emerald",
       "chips": [
         "PHP (CodeIgniter)",
@@ -605,7 +630,7 @@
   ],
   "networkNodeDetails": {
     "Backend Engineering": {
-      "desc": "Laravel, Node.js, TypeScript, REST APIs, GraphQL, mTLS, Prisma ORM, microservices architecture.",
+      "desc": "Laravel, Node.js, TypeScript, REST APIs, GraphQL, mTLS, Prisma ORM, microservices architecture, system design, and Architecture Decision Records.",
       "skills": [
         "Laravel",
         "Node.js",
